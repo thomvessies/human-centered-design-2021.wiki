@@ -1,0 +1,5 @@
+### Testvoorbereiding
+In week 2 besloot ik een website te maken waar je met alleen je toetsenbord doorheen kon navigeren. Dit wou ik testen door een simpele navigatiebalk te maken waar je met tab, shift en enter doorheen kon. Het idee was dat met tab het gefocuste element van de navigatiebalk steeds 1 verder zou opschuiven naar rechts. De combinatie shift+tab zou er juist voor zorgen dat het eerstvolgende element links van het gefocuste element gefocust werd. Indien aanwezig zou enter een dropdown menu kunnen openklappen. Op deze manier zou de gebruiker alleen het gewenste dropdownmenu kunnen openklappen in plaats van steeds ieder dropdownmenu moeten doorlopen voordat de gebruiker bij de juiste link aankomt.
+
+### De test
+De test was vrij snel voorbij. De conclusie van deze test was dat tab deels wordt uitgeschakeld door de screenreader van Roger. Hierdoor kon tab dus niks in de navbalk selecteren, maar wel losse linkjes op de website.
