@@ -6,4 +6,5 @@ De documentatie van dit vak heb ik in deze wiki verdeeld over vijf pagina's:
 3. [Test van week 1](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-1)
 4. [Test van week 2](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-2)
 5. [Test van week 3](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-3)
+6. [Conclusie van het testen](https://github.com/thomvessies/human-centered-design-2021/wiki/Conclusie-van-het-testen)
 
