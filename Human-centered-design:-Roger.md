@@ -1,4 +1,4 @@
-## Doel van het project
+## Doel van dit vak
 Het doel van dit project is het leren ontwerpen en testen van een website voor iemand met een specifieke beperking, zodat de online ervaring van de testpersoon verbeterd kan worden. Het gaat erom dat voor de testpersoon, in dit geval Roger, concepten gemaakt worden van websites. Deze concepten worden door Roger getest en kunnen daarna aan de hand van zijn feedback worden aangepast.
 
 ## Testpersoon
