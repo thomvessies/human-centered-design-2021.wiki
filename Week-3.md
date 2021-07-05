@@ -1,5 +1,8 @@
 ### Testvoorbereiding
 Om om het tab-probleem van de test van week 2 heen te werken wou ik de toetsen QWEASD gebruiken om door de website heen te navigeren. Hiervoor had ik de navigatiebalk van vorige week gebruikt en functionaliteiten aan de QWEASD toetsen toegevoegd. E zorgt ervoor dat de dropdown geopend werd. Q sloot alle openstaande dropdownmenu's. Met A en D kon je van links naar rechts het juiste dropdownmenu selecteren. Met W en S kon je in dit dropdownmenu van boven naar beneden navigeren.
+Het concept zag er als volgt uit:
+![Test3 concept](https://github.com/thomvessies/human-centered-design-2021/blob/master/screenshots/test3.PNG)
+
 
 ### De test
 De test bleek weer teleurstellend. In week 2 dacht ik dat de tab-toets deels uitgeschakeld was, omdat het toch een toets is die vaak meerdere functies heeft. Bij deze test bleek geen van de QWEASD-toetsen te werken zoals ze wel op mijn computer zonder screenreader deden. Hierdoor bleek deze manier van navigeren als de gebruiker gebruikt maakt van een screenreader niet mogelijk.
