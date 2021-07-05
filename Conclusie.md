@@ -1,0 +1,3 @@
+## De conclusie van het testen
+
+Als ik deze opdracht over zou moeten doen zou ik meteen Supernova downloaden en daarmee zelf gaan testen. Ik heb namelijk twee weken mijn concept niet echt kunnen testen, omdat Supernova de zelfgemaakte functies van de toetsen blokkeert. Als ik Supernova zelf had gedownload, zou ik er eerder achter zijn gekomen dat het concept niet ging werken en had ik sneller iets anders kunnen maken. Daardoor zou ik de tests kunnen besteden aan het testen en verbeteren van het design in plaats van het testen van de techniek.
