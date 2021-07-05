@@ -16,5 +16,5 @@ Als text stond op alle 3 de stukken 10 keer lorem 15. Na iedere regel nam de let
 De geteste lettergroottes waren 14 t/m 32 met, waarbij alleen de even getallen telden.
 Het resultaat was dat alles boven de 20 goed te lezen was, daarna werd het lastiger.
 
-
+Tijdens de testsessie bleek dat Roger veel moeite had met het gebruiken van de muis. Dus werd er gevraagd of hij niet liever met het toetsenbord door websites kon navigeren. Roger gaf aan dat hij dat liever wel deed, maar dat websites over het algemeen niet toegankelijk zijn met een toetsenbord. Zo kwam ik dus op het idee om een website te maken die makkelijk te gebruiken was met het toetsenbord. 
 
