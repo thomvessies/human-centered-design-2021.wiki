@@ -2,7 +2,7 @@ Op deze wiki staat de documentatie van mijn Human-Centered-Design opdracht!
 
 De documentatie van dit vak heb ik in deze wiki verdeeld over vijf pagina's:
 1. [Exclusive Design Principles](https://github.com/thomvessies/human-centered-design-2021/wiki/Exclusive-design-principles)
-2. [Human-Centered-Design: Roger](https://github.com/thomvessies/human-centered-design-2021/wiki/Human-centered-design:-Roger)
+2. [User scenario](https://github.com/thomvessies/human-centered-design-2021/wiki/User-scenario)
 3. [Test van week 1](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-1)
 4. [Test van week 2](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-2)
 5. [Test van week 3](https://github.com/thomvessies/human-centered-design-2021/wiki/Week-3)
